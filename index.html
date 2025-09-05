@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Responsive Layouts Assignment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <h1>My Responsive Webpage | PLP Week 4 Assignment</h1>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Layout -->
+  <main class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Sidebar</h2>
+      <p>This is the sidebar content.
+      <h4>List of Programming Language</h4>
+      <ul class="list">
+        <li><a href="#">Python</a></li>
+        <li><a href="#">JavaScript</a></li>
+        <li><a href="#">Java</a></li>
+        <li><a href="#">PHP</a></li>
+    </ul>
+    </aside>
+
+    <!-- Content Section -->
+    <section class="content">
+      <h2>Welcome to the Main Content</h2>
+      <p>
+        This section uses CSS Grid for the overall layout. Below, I used Flexbox to create responsive cards that adapt to screen size.
+      </p>
+
+      <!-- Flexbox Card Layout -->
+      <div class="card-container">
+        <div class="card">
+          <h3>Card One</h3>
+          <p>Flexbox makes it easy to align and distribute these cards.</p>
+        </div>
+        <div class="card">
+          <h3>Card Two</h3>
+          <p>Cards adjust in size and placement as the screen width changes.</p>
+        </div>
+        <div class="card">
+          <h3>Card Three</h3>
+          <p>On smaller screens, cards stack vertically for better readability.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; Mohammed | PLP Week4 Responsive Layout Assignment. All rights reserved.</p>
+  </footer>
+</body>
+</html>

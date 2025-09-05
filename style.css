@@ -1,0 +1,159 @@
+/* ========== Global Styles ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  min-height: 100vh;       /* Full height */
+  display: flex;           /* Flexbox for sticky footer */
+  flex-direction: column;  /* Vertical stack: header → content → footer */
+}
+
+h1, h2, h3 {
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+/* ========== Header (Sticky) ========== */
+.header {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* ========== Navbar using Flexbox (Sticky) ========== */
+.navbar {
+  background: #555;
+  position: sticky;
+  top: 70px; /* sticks right below header */
+  z-index: 999;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.navbar li {
+  margin: 0.5rem 1rem;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #ffcc00;
+}
+
+/* ========== Grid Layout for Main Container ========== */
+.container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  flex: 1; /* Push footer to bottom */
+}
+
+/* Sidebar */
+.sidebar {
+  background: #f4f4f4;
+  padding: 1rem;
+  border-radius: 8px;
+}
+/* ======Sidebar List====== */
+.list li {
+  margin: 0.5rem 1rem;
+  list-style: circle;
+}
+
+.list a {
+  text-decoration: none;
+  color: #000;
+
+}
+/* Content */
+.content {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* ========== Flexbox Cards ========== */
+.card-container {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.card {
+  flex: 1 1 250px; /* Flexible width, min 250px */
+  background: #fafafa;
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 0 3px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ========== Footer (Sticky at Bottom) ========== */
+.footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: auto; /* Snap footer to bottom */
+}
+
+/* ========== Responsive Breakpoints ========== */
+@media (max-width: 992px) {
+  .container {
+    grid-template-columns: 200px 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    order: 2; /* Sidebar below content */
+  }
+
+  .content {
+    order: 1;
+  }
+}
+
+@media (max-width: 500px) {
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card-container {
+    flex-direction: column;
+  }
+}
